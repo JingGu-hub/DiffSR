@@ -18,9 +18,25 @@ Overall architecture of DiffSR. DiffSR consists of two peer synchronized modules
 
 ## Datasets
 
-### Nguyen datasets
+### Nguyen and Nguyen_c datasets
 
-* Nguyen: [https://arxiv.org/pdf/1912.04871](https://arxiv.org/pdf/1912.04871)
+* Nguyen and Nguyen_c: [https://arxiv.org/pdf/1912.04871](https://arxiv.org/pdf/1912.04871)
+
+### Livermore datasets
+
+* Livermore: [https://arxiv.org/pdf/2111.00053](https://arxiv.org/pdf/2111.00053)
+
+### R Rational datasets
+
+* R Rational: [https://arxiv.org/pdf/2111.00053](https://arxiv.org/pdf/2111.00053)
+
+### AIFeynman datasets
+
+* AIFeynman: [https://www.science.org/doi/pdf/10.1126/sciadv.aay2631?referrer=https%3A%2F%2Fscholar.google.com%2F](https://www.science.org/doi/pdf/10.1126/sciadv.aay2631?referrer=https%3A%2F%2Fscholar.google.com%2F)
+
+### SRBench datasets
+
+* SRBench: [https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/c0c7c76d30bd3dcaefc96f40275bdc0a-Paper-round1.pdf](https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/c0c7c76d30bd3dcaefc96f40275bdc0a-Paper-round1.pdf)
 
 ## Usage
 Install Pytorch and the necessary dependencies.
