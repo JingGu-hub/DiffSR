@@ -1,6 +1,6 @@
 # Bridging Discrete and Continuous Search for Symbolic Regression
 
-Bridging Discrete and Continuous Search for Symbolic Regression [*"Bridging Discrete and Continuous Search for Symbolic Regression"*].
+This is the official code for our paper [*"Bridging Discrete and Continuous Search for Symbolic Regression"*].
 
 ## Abstract
 
@@ -18,9 +18,9 @@ Overall architecture of DiffSR. DiffSR consists of two peer synchronized modules
 
 ## Datasets
 
-### UEA 30 archive time series datasets
+### Nguyen datasets
 
-* [UEA 30 archive](http://www.timeseriesclassification.com/Downloads/Archives/Multivariate2018_arff.zip)
+* Nguyen: [https://arxiv.org/pdf/1912.04871](https://arxiv.org/pdf/1912.04871)
 
 ## Usage
 Install Pytorch and the necessary dependencies.
@@ -29,7 +29,7 @@ Install Pytorch and the necessary dependencies.
 pip install -r requirements.txt
 ```
 
-To train a TempoCL model on a dataset, run
+To train a DiffSR model on a dataset, run
 
 ```bash
 python main.py --archive UEA --dataset ArticularyWordRecognition --noise_type symmetric --label_noise_rate 0.2
