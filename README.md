@@ -48,17 +48,11 @@ pip install -r requirements.txt
 To train a DiffSR model on a dataset, run
 
 ```bash
-python main.py --archive UEA --dataset ArticularyWordRecognition --noise_type symmetric --label_noise_rate 0.2
+python main.py --data_dir your_data_dir --dataset Nguyen --dataset_id Nguyen-1 --model_name DiffMCTS
 ```
 
 ## Citation
 If you use this code for your research, please cite our paper:
 ```bash
-@article{zhou2026dualsimnet,
-  title={DualSimNet: Learning With Time Series Noisy Labels Via Intra-and Inter-Class Similarity},
-  author={Zhou, Yujue and Yang, Kaixiang and Yang, Shuanghua and Liu, Jiarong},
-  journal={IEEE Transactions on Big Data},
-  year={2026},
-  publisher={IEEE}
-}
+
 ```
